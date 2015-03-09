@@ -3,6 +3,7 @@ Welcome to the MissionLibrary wiki!
 # How to use the library ? Nothing less easy !
 
 This few lines will create the new mission panel : 
+
 `           MissionPanel mp = new MissionPanel("SQL Mission");
             Mission mission = new Mission("Premier mission","Premiere description");
             mission.addSubmission(new Submission("Premier sub","Premiere sub desc"));
