@@ -21,6 +21,8 @@ This few lines will create the new mission panel :
         mp.addMission(mission2);
         mp.addMission(mission2);
 `
+
 And to get only the panel : 
-`         mp.getPannelFrame();
-`
+`mp.getPannelFrame();`
+
+This function return the pannel that you can add to your frame.
